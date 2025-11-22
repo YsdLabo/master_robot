@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+  <include file="$(find-pkg-share master_robot)/launch/master_robot_description.launch.xml" />
+  <include file="$(find-pkg-share ydlidar_ros2_driver)/launch/ydlidar_launch.py" />
+  <include file="$(find-pkg-share bno055_usb_stick_ros2)/launch/bno055_usb_stick.launch.xml"/>
+  <include file="$(find-pkg-share inwheel_motor_ros2)/launch/diff_robot_controller.launch.xml" />
+</launch>
